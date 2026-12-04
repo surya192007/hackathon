@@ -52,8 +52,20 @@ function App() {
       <main className="main">
         <Navbar />
 
-        {page === "dashboard" && <Dashboard />}
+        {page === "dashboard" && (
+          <>
+            <Dashboard />
 
+            {/* Git Assignment - Feature Update */}
+            <section className="git-assignment">
+              <h2>Git Version Control Assignment</h2>
+              <p>
+                Demonstrating Git branching, commits, and
+                merging using GitHub.
+              </p>
+            </section>
+          </>
+        )}
         {page === "projects" && <Projects />}
 
         {page === "tasks" && <Tasks />}
